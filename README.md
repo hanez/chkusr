@@ -1,6 +1,6 @@
 # chkusr
 
-![chkusr logo](chkusr.png)
+![chkusr](chkusr.png)
 
 chkusr is a set of programs (chkgrp, chkpwd and chkpwr) to verify information about a user and/or group on UNIX based systems.
 
